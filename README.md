@@ -36,7 +36,10 @@
 
 ## Демонстрация работы программы
 
-Скриншоты задания: стартовое окно RiceRocks («CLICK TO START») и игровой процесс с астероидами, жизнями и очками. После запуска у себя можно положить собственные снимки в `screenshots/`.
+Скриншоты задания: стартовое окно RiceRocks («CLICK TO START») и игровой процесс с астероидами, жизнями и очками. 
+<img width="991" height="778" alt="image" src="https://github.com/user-attachments/assets/ef197c82-baf3-4212-9a70-2a9a6406e43c" />
+
+<img width="986" height="781" alt="image" src="https://github.com/user-attachments/assets/d7ddf0d1-8a75-4d0a-abb7-2bcd9f1157ce" />
 
 ---
 
@@ -63,7 +66,7 @@ Windows:
 
 ```bash
 python -m venv venv
-venv\Scripts\activate
+source venv\Scripts\activate
 ```
 
 macOS / Linux:
@@ -177,6 +180,3 @@ python -m unittest discover -s tests -v
 
 ---
 
-## Лицензия ресурсов
-
-Изображения — публичные ассеты курса Rice/Coursera «An Introduction to Interactive Programming in Python» (RiceRocks / Codeskulptor, каталог lathrop). Используются в учебных целях.
